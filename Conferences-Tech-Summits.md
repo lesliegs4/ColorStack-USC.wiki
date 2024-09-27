@@ -1,1 +1,3 @@
-bruh
+| Program Name | Description | Requirements | Deadline |
+| ------------ | ----------- | ------------ | -------- |
+| TEC Innovate | <ul> <li>Aspiring tech professional, ages 18+</li> <li>Demonstrated technical experience (via professional experience, technical certification or degree)</li> <li>Actively pursuing or have relevant technical experience (personal projects/ventures, internships, bootcamps, etc).</li> </ul> |
