@@ -6,7 +6,7 @@ Now, choose something you are in most need of right now..
 ## [Internships](Internships)
 ## [Full-time Positions](https://github.com/lesliegs4/ColorStack-USC/wiki/Full%E2%80%90Time-Positions)
 ## [Conferences/Tech Summits](https://github.com/lesliegs4/ColorStack-USC/wiki/Conferences-and-Tech-Summits)
-## [Scholarships]
+## [Scholarships](Scholarships)
 ## [Resume Resources](https://github.com/lesliegs4/ColorStack-USC/wiki/Resume-Resources)
 ## [Interviewing Resources]
 ## [General Networking Help]
