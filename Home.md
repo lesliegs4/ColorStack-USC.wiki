@@ -2,7 +2,7 @@ Welcome to the ColorStack-USC wiki! Looking to get your money up AND your funny 
 
 Now, choose something you are in most need of right now...
 
-- Internships [https://github.com/lesliegs4/ColorStack-USC/wiki/Internships]
+- (Internships) [#https://github.com/lesliegs4/ColorStack-USC/wiki/Internships]
 - Full-time Positions
 - Conferences/Tech Summits
 - Scholarships
