@@ -1,1 +1,1 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Ftenor.com%2Fview%2Ffriday-you-aint-got-no-job-aint-got-shit-to-do-chris-tucker-gif-16635361&psig=AOvVaw3bBK5hSDsupfxXcbtghmxs&ust=1727512911650000&source=images&cd=vfe&opi=89978449&ved=0CBMQjRxqFwoTCKDzmZ3d4ogDFQAAAAAdAAAAABAE)
+![](https://media1.tenor.com/m/VDFmc9lIWwEAAAAd/friday-you-aint-got-no-job.gif)
