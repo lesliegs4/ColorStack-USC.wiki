@@ -1,0 +1,3 @@
+| Resource | Description |
+| -------- | ----------- |
+| [Jobscan](https://www.jobscan.co/) | Jobscan is a great way of cross-referencing your resumé with your desired job's description. Tailoring your resume is IMPORTANT! Candidates that match the job description by >70% are around TWICE as likely to get an interview. They only offer 2 free scans per month, but they offer unlimited scans on their premium account (which is 2 weeks free for new sign ups). During this time, I would say it's worth. |
