@@ -8,5 +8,5 @@ Now, choose something you are in most need of right now..
 ## [Conferences/Tech Summits](https://github.com/lesliegs4/ColorStack-USC/wiki/Conferences-and-Tech-Summits)
 ## [Scholarships](Scholarships)
 ## [Resume Resources](https://github.com/lesliegs4/ColorStack-USC/wiki/Resume-Resources)
-## [Interviewing Resources]
+## [Interview Resources](https://github.com/lesliegs4/ColorStack-USC/wiki/Interviewing-Resources)
 ## [General Networking Help]
