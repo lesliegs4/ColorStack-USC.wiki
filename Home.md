@@ -1,1 +1,11 @@
-Welcome to the ColorStack-USC wiki!
+Welcome to the ColorStack-USC wiki! Looking to get your money up AND your funny up? You're in the right mf place. Check out all the opportunities ColorStack has compiled together to help YOU get your bread up. Know of any good opportunities? DON'T GATEKEEP!! Suggest an edit and commit it to the Github! The VPs of Professional Programming will be sure to take a look and approve your suggestions.
+
+Now, choose something you are in most need of right now...
+
+- Internships
+- Full-time Positions
+- Conferences/Tech Summits
+- Scholarships
+- Resume Resources
+- Interviewing Resources
+- General Networking Help
