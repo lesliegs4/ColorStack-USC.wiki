@@ -4,9 +4,9 @@ Looking to get your money up AND your funny up? You're in the right mf place. Ch
 
 Now, choose something you are in most need of right now..
 ## [Internships](Internships)
-## Full-time Positions
-## Conferences/Tech Summits
-## Scholarships
-## Resume Resources
-## Interviewing Resources
-## General Networking Help
+## [Full-time Positions]
+## [Conferences/Tech Summits](Conferences and Tech Summits)
+## [Scholarships]
+## [Resume Resources]
+## [Interviewing Resources]
+## [General Networking Help]
