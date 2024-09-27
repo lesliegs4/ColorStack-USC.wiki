@@ -2,10 +2,10 @@ Welcome to the ColorStack-USC wiki! Looking to get your money up AND your funny 
 
 Now, choose something you are in most need of right now...
 
-Internships
-Full-time Positions
-Conferences/Tech Summits
-Scholarships
-Resume Resources
-Interviewing Resources
-General Networking Help
+- Internships
+- Full-time Positions
+- Conferences/Tech Summits
+- Scholarships
+- Resume Resources
+- Interviewing Resources
+- General Networking Help
