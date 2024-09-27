@@ -9,4 +9,4 @@ Now, choose something you are in most need of right now..
 ## [Scholarships](Scholarships)
 ## [Resume Resources](https://github.com/lesliegs4/ColorStack-USC/wiki/Resume-Resources)
 ## [Interview Resources](https://github.com/lesliegs4/ColorStack-USC/wiki/Interviewing-Resources)
-## [General Networking Help]
+## [General Networking Help](https://github.com/lesliegs4/ColorStack-USC/wiki/General-Networking-Help)
