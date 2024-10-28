@@ -1,8 +1,7 @@
 ![friday-you-aint-got-no-job](https://github.com/user-attachments/assets/fd13f0d7-2726-4342-8a26-9dd92f3c630f)
 | Program Name | Description | Requirements | Deadline |
 | ------------ | ----------- | ------------ | -------- |
-| Meta Software Engineer (University Grad) | * Develop a strong understanding of relevant product area, codebase, and/or systems
-* Demonstrate proficiency in data analysis, programming and software engineering
+| Meta Software Engineer (University Grad) | * Develop a strong understanding of relevant product area, codebase, and/or systems * Demonstrate proficiency in data analysis, programming and software engineering
 * Produce high quality code with good test coverage, using modern abstractions and frameworks
 * Work independently, use available resources to get unblocked, and complete tasks on-schedule by exercising strong judgement and problem solving skills
 * Master Facebook’s development standards from developing to releasing code in order to take on tasks and projects with increasing levels of complexity
