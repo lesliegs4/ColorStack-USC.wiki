@@ -11,3 +11,16 @@
 * Experience coding in an industry-standard language (e.g. Java, Python, C++, JavaScript)
 * Must obtain work authorization in country of employment at the time of hire, and maintain ongoing work authorization during employment Demonstrated software engineering experience from previous internship, work experience, coding competitions, or publications
 * Currently has, or is in the process of obtaining, a Bachelors or Masters degree in Computer Science or a related field
+# [Software Engineer I, Entry-Level](https://boards.greenhouse.io/doordashusa/jobs/6330949?gh_src=8d4f53c61us)
+### Description 
+* Develop, maintain and ship technical elements with the support of your mentor, manager, and team members
+* Act on feedback, coaching, and mentorship from your mentor and team members
+* Actively learn about the elements to which you contribute
+* Make a direct impact on our business by collaborating with your team to solve problems for our customers
+### Requirements 
+* B.S., M.S. in Computer Science or related disciplines with graduation date between Fall 2024 and Summer 2025
+* At least 2 previous Software Engineering internships or equivalent work experience, with no more than 2 years of full-time work experience
+* Experience working with databases (e.g. SQL)
+* Solid understanding of algorithms and data structures
+* Experience working with at least one object-oriented programming language )e.g. Python, Java, Kotlin, etc.)
+* Experience writing clean code, working with version control, and unit testing
